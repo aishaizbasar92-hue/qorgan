@@ -1,0 +1,8 @@
+{
+  "appId": "kz.ortaq.qorgan",
+  "appName": "QORǴAN",
+  "webDir": "www",
+  "backgroundColor": "#F3F7FA",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "always" }
+}
